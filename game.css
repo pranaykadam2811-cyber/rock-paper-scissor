@@ -8,7 +8,6 @@ h1 {
   font-size: 3.5rem;
 }
 
-
 * {
   margin: 0;
   padding: 0;
@@ -69,4 +68,54 @@ img {
   display: inline;
   padding: 1rem; /* rectangular box motha honysathi , space between text and border */
   border-radius: 1rem; /*  box che 4 hi curves circular honysathi , Rounded corners */
+}
+
+/* Mobile Responsive Fix */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.5rem;
+    height: auto;
+    line-height: 1.3;
+    padding: 1rem 0.5rem;
+  }
+
+  .choices {
+    gap: 1rem;
+    margin-top: 2.5rem;
+  }
+
+  .choice {
+    width: 95px;
+    height: 95px;
+  }
+
+  .choice img {
+    width: 85px;
+    height: 85px;
+  }
+
+  .score-board {
+    gap: 2.5rem;
+    margin-top: 2.5rem;
+    font-size: 1.3rem;
+  }
+
+  #user-score,
+  #comp-score {
+    font-size: 2.8rem;
+  }
+
+  .msg-container {
+    margin-top: 2.5rem;
+    padding: 0 1rem;
+  }
+
+  #msg {
+    font-size: 1.1rem;
+    line-height: 1.4;
+    height: auto;
+    padding: 0.8rem 1.2rem;
+    display: inline-block;
+    max-width: 95%;
+  }
 }
