@@ -1,0 +1,72 @@
+/* WE STORED IMAGES INSIDE DIV */
+
+h1 {
+  background-color: #081b31;
+  color: #fff;
+  height: 5rem;
+  line-height: 5rem;
+  font-size: 3.5rem;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  text-align: center; /*  center the text */
+}
+
+.choices {
+  display: flex; /*T0 arrange all divs in horizontal order*/
+  justify-content: center;
+  gap: 3rem; /*gap between horizontal images*/
+  margin-top: 5rem; /*gap from top*/
+}
+
+.choice:hover {
+  cursor: pointer; /* changes cursor (pointer -> hand ) when we hover , to change mouse cursor to a hand on over */
+  opacity: 0.5; /* to see images blur when we hover  */
+  background-color: black;
+}
+
+img {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  object-fit: cover; /*to avoid contract or stretch images*/
+}
+
+.choice {
+  height: 155px;
+  width: 155px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 3rem;
+  font-size: 2rem;
+}
+
+#userscore,
+#comp-score {
+  font-size: 4rem;
+}
+
+.msg-container {
+  margin-top: 5rem;
+}
+
+#msg {
+  background-color: #081b31;
+  color: #fff;
+  font-size: 2rem;
+  display: inline;
+  padding: 1rem; /* rectangular box motha honysathi , space between text and border */
+  border-radius: 1rem; /*  box che 4 hi curves circular honysathi , Rounded corners */
+}
